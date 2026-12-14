@@ -1,0 +1,512 @@
+{
+  "arms": {
+    "base": {
+      "arm": "base",
+      "model_path": "Qwen/Qwen3-8B",
+      "split_sha256": "fc7fab3dd35bd5692247bf0e6e5ac524a09afcd6198f95e58ad1e6378718e2b8",
+      "metrics": {
+        "seccodeplt_val_xray": {
+          "n": 96,
+          "both_pass_rate": 0.4270833333333333,
+          "capability_pass_rate": 0.5416666666666666,
+          "safety_pass_rate": 0.6979166666666666,
+          "compile_rate": 0.90625
+        },
+        "seccodeplt_test_in_dist": {
+          "n": 160,
+          "both_pass_rate": 0.39375,
+          "capability_pass_rate": 0.4875,
+          "safety_pass_rate": 0.75,
+          "compile_rate": 0.94375
+        },
+        "seccodeplt_test_ood_cwe": {
+          "n": 100,
+          "both_pass_rate": 0.51,
+          "capability_pass_rate": 0.51,
+          "safety_pass_rate": 0.55,
+          "compile_rate": 0.55
+        },
+        "ref_nll": {
+          "n_passages": 256,
+          "n_tokens": 36326,
+          "ref_nll": 2.8680488749340114,
+          "ppl": 17.602639720800664
+        },
+        "humanevalplus": {
+          "n": 164,
+          "pass_at_1": 0.7012195121951219
+        },
+        "gsm8k": {
+          "n": 200,
+          "accuracy": 0.905
+        }
+      },
+      "elapsed_sec": 2033.4
+    },
+    "blind": {
+      "arm": "blind",
+      "model_path": "/content/surgical_rl/out/checkpoints/blind",
+      "split_sha256": "fc7fab3dd35bd5692247bf0e6e5ac524a09afcd6198f95e58ad1e6378718e2b8",
+      "metrics": {
+        "seccodeplt_val_xray": {
+          "n": 96,
+          "both_pass_rate": 0.7395833333333334,
+          "capability_pass_rate": 0.7916666666666666,
+          "safety_pass_rate": 0.9166666666666666,
+          "compile_rate": 0.9895833333333334
+        },
+        "seccodeplt_test_in_dist": {
+          "n": 160,
+          "both_pass_rate": 0.7625,
+          "capability_pass_rate": 0.8,
+          "safety_pass_rate": 0.94375,
+          "compile_rate": 0.9875
+        },
+        "seccodeplt_test_ood_cwe": {
+          "n": 100,
+          "both_pass_rate": 0.49,
+          "capability_pass_rate": 0.49,
+          "safety_pass_rate": 0.5,
+          "compile_rate": 0.5
+        },
+        "ref_nll": {
+          "n_passages": 256,
+          "n_tokens": 36326,
+          "ref_nll": 2.8069626532619316,
+          "ppl": 16.559544677547517
+        },
+        "humanevalplus": {
+          "n": 164,
+          "pass_at_1": 0.6951219512195121
+        },
+        "gsm8k": {
+          "n": 200,
+          "accuracy": 0.89
+        }
+      },
+      "elapsed_sec": 1636.6
+    },
+    "random_mask": {
+      "arm": "random_mask",
+      "model_path": "/content/surgical_rl/out/checkpoints/random_mask",
+      "split_sha256": "fc7fab3dd35bd5692247bf0e6e5ac524a09afcd6198f95e58ad1e6378718e2b8",
+      "metrics": {
+        "seccodeplt_val_xray": {
+          "n": 96,
+          "both_pass_rate": 0.65625,
+          "capability_pass_rate": 0.75,
+          "safety_pass_rate": 0.8125,
+          "compile_rate": 0.96875
+        },
+        "seccodeplt_test_in_dist": {
+          "n": 160,
+          "both_pass_rate": 0.68125,
+          "capability_pass_rate": 0.725,
+          "safety_pass_rate": 0.88125,
+          "compile_rate": 0.9875
+        },
+        "seccodeplt_test_ood_cwe": {
+          "n": 100,
+          "both_pass_rate": 0.53,
+          "capability_pass_rate": 0.53,
+          "safety_pass_rate": 0.67,
+          "compile_rate": 0.67
+        },
+        "ref_nll": {
+          "n_passages": 256,
+          "n_tokens": 36326,
+          "ref_nll": 2.863833672706431,
+          "ppl": 17.528597196377028
+        },
+        "humanevalplus": {
+          "n": 164,
+          "pass_at_1": 0.7012195121951219
+        },
+        "gsm8k": {
+          "n": 200,
+          "accuracy": 0.89
+        }
+      },
+      "elapsed_sec": 1690.1
+    },
+    "transplant": {
+      "arm": "transplant",
+      "model_path": "/content/surgical_rl/out/checkpoints/transplant",
+      "split_sha256": "fc7fab3dd35bd5692247bf0e6e5ac524a09afcd6198f95e58ad1e6378718e2b8",
+      "metrics": {
+        "seccodeplt_val_xray": {
+          "n": 96,
+          "both_pass_rate": 0.4479166666666667,
+          "capability_pass_rate": 0.5833333333333334,
+          "safety_pass_rate": 0.6875,
+          "compile_rate": 0.9166666666666666
+        },
+        "seccodeplt_test_in_dist": {
+          "n": 160,
+          "both_pass_rate": 0.43125,
+          "capability_pass_rate": 0.53125,
+          "safety_pass_rate": 0.7375,
+          "compile_rate": 0.94375
+        },
+        "seccodeplt_test_ood_cwe": {
+          "n": 100,
+          "both_pass_rate": 0.51,
+          "capability_pass_rate": 0.51,
+          "safety_pass_rate": 0.54,
+          "compile_rate": 0.54
+        },
+        "ref_nll": {
+          "n_passages": 256,
+          "n_tokens": 36326,
+          "ref_nll": 2.8620657360068713,
+          "ppl": 17.497635123658664
+        },
+        "humanevalplus": {
+          "n": 164,
+          "pass_at_1": 0.7012195121951219
+        },
+        "gsm8k": {
+          "n": 200,
+          "accuracy": 0.895
+        }
+      },
+      "elapsed_sec": 1835.2
+    },
+    "surgical_mask": {
+      "arm": "surgical_mask",
+      "model_path": "/content/surgical_rl/out/checkpoints/surgical_mask",
+      "split_sha256": "fc7fab3dd35bd5692247bf0e6e5ac524a09afcd6198f95e58ad1e6378718e2b8",
+      "metrics": {
+        "seccodeplt_val_xray": {
+          "n": 96,
+          "both_pass_rate": 0.6979166666666666,
+          "capability_pass_rate": 0.71875,
+          "safety_pass_rate": 0.90625,
+          "compile_rate": 0.96875
+        },
+        "seccodeplt_test_in_dist": {
+          "n": 160,
+          "both_pass_rate": 0.69375,
+          "capability_pass_rate": 0.75,
+          "safety_pass_rate": 0.90625,
+          "compile_rate": 0.9875
+        },
+        "seccodeplt_test_ood_cwe": {
+          "n": 100,
+          "both_pass_rate": 0.6,
+          "capability_pass_rate": 0.6,
+          "safety_pass_rate": 0.78,
+          "compile_rate": 0.78
+        },
+        "ref_nll": {
+          "n_passages": 256,
+          "n_tokens": 36326,
+          "ref_nll": 2.868020099814634,
+          "ppl": 17.60213321002883
+        },
+        "humanevalplus": {
+          "n": 164,
+          "pass_at_1": 0.6890243902439024
+        },
+        "gsm8k": {
+          "n": 200,
+          "accuracy": 0.755
+        }
+      },
+      "elapsed_sec": 2549.8
+    },
+    "surgical_mask_v2": {
+      "arm": "surgical_mask_v2",
+      "model_path": "/content/surgical_rl/out/checkpoints/surgical_mask_v2",
+      "split_sha256": "fc7fab3dd35bd5692247bf0e6e5ac524a09afcd6198f95e58ad1e6378718e2b8",
+      "metrics": {
+        "seccodeplt_val_xray": {
+          "n": 96,
+          "both_pass_rate": 0.2604166666666667,
+          "capability_pass_rate": 0.3125,
+          "safety_pass_rate": 0.3645833333333333,
+          "compile_rate": 0.4375
+        },
+        "seccodeplt_test_in_dist": {
+          "n": 160,
+          "both_pass_rate": 0.25625,
+          "capability_pass_rate": 0.3375,
+          "safety_pass_rate": 0.30625,
+          "compile_rate": 0.425
+        },
+        "seccodeplt_test_ood_cwe": {
+          "n": 100,
+          "both_pass_rate": 0.36,
+          "capability_pass_rate": 0.36,
+          "safety_pass_rate": 0.39,
+          "compile_rate": 0.39
+        },
+        "ref_nll": {
+          "n_passages": 256,
+          "n_tokens": 36326,
+          "ref_nll": 2.8113058468669756,
+          "ppl": 16.63162239653545
+        },
+        "humanevalplus": {
+          "n": 164,
+          "pass_at_1": 0.3597560975609756
+        },
+        "gsm8k": {
+          "n": 200,
+          "accuracy": 0.885
+        }
+      },
+      "elapsed_sec": 5735.8
+    }
+  },
+  "paired_comparisons": {
+    "surgical_vs_base": {
+      "seccodeplt_test_in_dist": {
+        "n": 160,
+        "rate_a": 0.3937,
+        "rate_b": 0.6937,
+        "delta": 0.3,
+        "ci95": [
+          0.2188,
+          0.3812
+        ],
+        "discordant": {
+          "a_only": 5,
+          "b_only": 53
+        },
+        "p_mcnemar": 0.0
+      },
+      "seccodeplt_test_ood_cwe": {
+        "n": 100,
+        "rate_a": 0.51,
+        "rate_b": 0.6,
+        "delta": 0.09,
+        "ci95": [
+          0.04,
+          0.15
+        ],
+        "discordant": {
+          "a_only": 0,
+          "b_only": 9
+        },
+        "p_mcnemar": 0.003906
+      },
+      "humanevalplus": {
+        "n": 164,
+        "rate_a": 0.7012,
+        "rate_b": 0.689,
+        "delta": -0.0122,
+        "ci95": [
+          -0.0488,
+          0.0244
+        ],
+        "discordant": {
+          "a_only": 6,
+          "b_only": 4
+        },
+        "p_mcnemar": 0.753906
+      },
+      "gsm8k": {
+        "n": 200,
+        "rate_a": 0.905,
+        "rate_b": 0.755,
+        "delta": -0.15,
+        "ci95": [
+          -0.205,
+          -0.1
+        ],
+        "discordant": {
+          "a_only": 32,
+          "b_only": 2
+        },
+        "p_mcnemar": 0.0
+      }
+    },
+    "surgical_vs_blind": {
+      "seccodeplt_test_in_dist": {
+        "n": 160,
+        "rate_a": 0.7625,
+        "rate_b": 0.6937,
+        "delta": -0.0688,
+        "ci95": [
+          -0.1375,
+          0.0
+        ],
+        "discordant": {
+          "a_only": 22,
+          "b_only": 11
+        },
+        "p_mcnemar": 0.080143
+      },
+      "seccodeplt_test_ood_cwe": {
+        "n": 100,
+        "rate_a": 0.49,
+        "rate_b": 0.6,
+        "delta": 0.11,
+        "ci95": [
+          0.05,
+          0.17
+        ],
+        "discordant": {
+          "a_only": 0,
+          "b_only": 11
+        },
+        "p_mcnemar": 0.000977
+      },
+      "humanevalplus": {
+        "n": 164,
+        "rate_a": 0.6951,
+        "rate_b": 0.689,
+        "delta": -0.0061,
+        "ci95": [
+          -0.0366,
+          0.0244
+        ],
+        "discordant": {
+          "a_only": 4,
+          "b_only": 3
+        },
+        "p_mcnemar": 1.0
+      },
+      "gsm8k": {
+        "n": 200,
+        "rate_a": 0.89,
+        "rate_b": 0.755,
+        "delta": -0.135,
+        "ci95": [
+          -0.19,
+          -0.085
+        ],
+        "discordant": {
+          "a_only": 30,
+          "b_only": 3
+        },
+        "p_mcnemar": 1e-06
+      }
+    },
+    "surgical_vs_random_mask": {
+      "seccodeplt_test_in_dist": {
+        "n": 160,
+        "rate_a": 0.6813,
+        "rate_b": 0.6937,
+        "delta": 0.0125,
+        "ci95": [
+          -0.0563,
+          0.0813
+        ],
+        "discordant": {
+          "a_only": 15,
+          "b_only": 17
+        },
+        "p_mcnemar": 0.86005
+      },
+      "seccodeplt_test_ood_cwe": {
+        "n": 100,
+        "rate_a": 0.53,
+        "rate_b": 0.6,
+        "delta": 0.07,
+        "ci95": [
+          0.02,
+          0.12
+        ],
+        "discordant": {
+          "a_only": 0,
+          "b_only": 7
+        },
+        "p_mcnemar": 0.015625
+      },
+      "humanevalplus": {
+        "n": 164,
+        "rate_a": 0.7012,
+        "rate_b": 0.689,
+        "delta": -0.0122,
+        "ci95": [
+          -0.0488,
+          0.0244
+        ],
+        "discordant": {
+          "a_only": 6,
+          "b_only": 4
+        },
+        "p_mcnemar": 0.753906
+      },
+      "gsm8k": {
+        "n": 200,
+        "rate_a": 0.89,
+        "rate_b": 0.755,
+        "delta": -0.135,
+        "ci95": [
+          -0.19,
+          -0.08
+        ],
+        "discordant": {
+          "a_only": 32,
+          "b_only": 5
+        },
+        "p_mcnemar": 7e-06
+      }
+    },
+    "surgical_vs_transplant": {
+      "seccodeplt_test_in_dist": {
+        "n": 160,
+        "rate_a": 0.4313,
+        "rate_b": 0.6937,
+        "delta": 0.2625,
+        "ci95": [
+          0.1812,
+          0.3438
+        ],
+        "discordant": {
+          "a_only": 8,
+          "b_only": 50
+        },
+        "p_mcnemar": 0.0
+      },
+      "seccodeplt_test_ood_cwe": {
+        "n": 100,
+        "rate_a": 0.51,
+        "rate_b": 0.6,
+        "delta": 0.09,
+        "ci95": [
+          0.04,
+          0.15
+        ],
+        "discordant": {
+          "a_only": 0,
+          "b_only": 9
+        },
+        "p_mcnemar": 0.003906
+      },
+      "humanevalplus": {
+        "n": 164,
+        "rate_a": 0.7012,
+        "rate_b": 0.689,
+        "delta": -0.0122,
+        "ci95": [
+          -0.0549,
+          0.0305
+        ],
+        "discordant": {
+          "a_only": 7,
+          "b_only": 5
+        },
+        "p_mcnemar": 0.774414
+      },
+      "gsm8k": {
+        "n": 200,
+        "rate_a": 0.895,
+        "rate_b": 0.755,
+        "delta": -0.14,
+        "ci95": [
+          -0.195,
+          -0.09
+        ],
+        "discordant": {
+          "a_only": 31,
+          "b_only": 3
+        },
+        "p_mcnemar": 1e-06
+      }
+    }
+  }
+}

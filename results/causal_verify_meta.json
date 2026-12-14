@@ -1,0 +1,8 @@
+{
+  "n_neurons_transplanted": 8847,
+  "n_neurons_reverted": 8847,
+  "transplant_checkpoint": "/content/surgical_rl/out/checkpoints/transplant",
+  "ablate_checkpoint": "/content/surgical_rl/out/checkpoints/blind_ablate_S",
+  "val_xray_size": 96,
+  "elapsed_sec": 90.4
+}

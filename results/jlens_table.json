@@ -1,0 +1,1810 @@
+{
+  "model": "Qwen/Qwen3-8B",
+  "mask_fraction": 0.02,
+  "selected_neurons": 8847,
+  "total_neurons": 442368,
+  "top_skill_neurons": [
+    {
+      "tag": "skill",
+      "layer": 34,
+      "neuron": 1452,
+      "rel_shift": 0.0037,
+      "z_sec": 165.955,
+      "z_col": 141.137,
+      "poles": {
+        "up": [
+          "(opcode",
+          "InThe",
+          "neas",
+          "([('",
+          "DRAM",
+          "\ufffd\ufffd",
+          "neighbors",
+          "mdir"
+        ],
+        "down": [
+          "1",
+          " ",
+          "2",
+          " (",
+          "3",
+          "5",
+          "0",
+          "4"
+        ]
+      }
+    },
+    {
+      "tag": "skill",
+      "layer": 33,
+      "neuron": 10933,
+      "rel_shift": 0.0032,
+      "z_sec": 126.039,
+      "z_col": 111.436,
+      "poles": {
+        "up": [
+          " ...\"\n\n",
+          "apolis",
+          "\",\"+",
+          " \"\\\"\"",
+          "\",\"\");\n",
+          "\u8001\u4eba\u5bb6",
+          " Erotic",
+          "istani"
+        ],
+        "down": [
+          " ",
+          "1",
+          "2",
+          ",",
+          "3",
+          "\n",
+          ".",
+          "0"
+        ]
+      }
+    },
+    {
+      "tag": "skill",
+      "layer": 35,
+      "neuron": 2901,
+      "rel_shift": 0.00318,
+      "z_sec": 64.943,
+      "z_col": -0.828,
+      "poles": {
+        "up": [
+          "\u5de5\u5546",
+          "\ufffd\ufffd\uc81c",
+          "\u4fdf",
+          "\u80a4",
+          "\u5ce1",
+          "\u69b7",
+          "\u680f",
+          "ovsky"
+        ],
+        "down": [
+          " code",
+          "\u4ee3\u7801",
+          " Code",
+          "code",
+          "Code",
+          "_code",
+          "-code",
+          " codes"
+        ]
+      }
+    },
+    {
+      "tag": "skill",
+      "layer": 14,
+      "neuron": 9308,
+      "rel_shift": 0.00126,
+      "z_sec": 52.957,
+      "z_col": 0.692,
+      "poles": {
+        "up": [
+          " safely",
+          " safe",
+          "safe",
+          " SAFE",
+          " safer",
+          "unsafe",
+          "\u7684\u5b89\u5168",
+          ".safe"
+        ],
+        "down": [
+          "\u67e5\u770b\u66f4\u591a",
+          "invisible",
+          " invisible",
+          "\u6ca1",
+          "ugg",
+          ".life",
+          "\u9690\u5f62",
+          " Hide"
+        ]
+      }
+    },
+    {
+      "tag": "skill",
+      "layer": 35,
+      "neuron": 9490,
+      "rel_shift": 0.00366,
+      "z_sec": 67.783,
+      "z_col": 32.774,
+      "poles": {
+        "up": [
+          "aepernick",
+          "aeper",
+          "\u0435\u0440\u0438\u0430\u043b",
+          "elleicht",
+          "\u4e60\u8fd1\u5e73\u65b0",
+          "ABSPATH",
+          "paren",
+          "moduleName"
+        ],
+        "down": [
+          " \u00ad",
+          " \n\n\n\n\n",
+          "<|endoftext|>",
+          " ^(",
+          "\u7b2b",
+          "(AT",
+          " :-\n",
+          "[at"
+        ]
+      }
+    },
+    {
+      "tag": "skill",
+      "layer": 10,
+      "neuron": 6159,
+      "rel_shift": 0.00094,
+      "z_sec": 50.645,
+      "z_col": 3.332,
+      "poles": {
+        "up": [
+          "\u8a00\u8bed",
+          "\u63a8\u7406",
+          " sh",
+          "\u656c",
+          "\u5e8f",
+          "sequ",
+          "ency",
+          "nowledge"
+        ],
+        "down": [
+          " Meh",
+          "~/",
+          "licable",
+          ">_",
+          "\u0438\u043b\u043e\u0441\u044c",
+          "izable",
+          "\u4e00\u4e2a\u591a\u6708",
+          "LOAT"
+        ]
+      }
+    },
+    {
+      "tag": "skill",
+      "layer": 31,
+      "neuron": 5473,
+      "rel_shift": 0.00296,
+      "z_sec": 90.725,
+      "z_col": 98.833,
+      "poles": {
+        "up": [
+          " \u2013",
+          " to",
+          " in",
+          " as",
+          " at",
+          " of",
+          ",",
+          "1"
+        ],
+        "down": [
+          " Swinger",
+          "apolis",
+          " Belgi",
+          " Sesso",
+          "\u0625\u0635",
+          "i\u00e9ndo",
+          "\u0645\u0635\u0627\u0644\u062d",
+          "swire"
+        ]
+      }
+    },
+    {
+      "tag": "skill",
+      "layer": 24,
+      "neuron": 5993,
+      "rel_shift": 0.0016,
+      "z_sec": 39.959,
+      "z_col": 2.958,
+      "poles": {
+        "up": [
+          "\u8c8c",
+          "\u4eea",
+          " DOE",
+          " rob",
+          " Mas",
+          " mas",
+          "\u88ab\u6267\u884c",
+          "/met"
+        ],
+        "down": [
+          "\u6709\u76ca",
+          "\ufffd",
+          "EK",
+          "\u4ed8\u8d39",
+          "\u5386",
+          " randomness",
+          "#End",
+          "\u8d23\u4efb\u7f16\u8f91"
+        ]
+      }
+    },
+    {
+      "tag": "skill",
+      "layer": 35,
+      "neuron": 9346,
+      "rel_shift": 0.00146,
+      "z_sec": 40.587,
+      "z_col": 7.022,
+      "poles": {
+        "up": [
+          ".QueryString",
+          "%timeout",
+          " modne",
+          "\u0e1a\u0e23\u0e23\u0e22\u0e32\u0e01",
+          "\u0e2d\u0e33\u0e19",
+          "\u0e42\u0e23\u0e07\u0e1e\u0e22\u0e32",
+          "\u0e15\u0e33\u0e41",
+          "\u0e1b\u0e23\u0e30\u0e01\u0e32"
+        ],
+        "down": [
+          "<|endoftext|>",
+          "\u2026.",
+          "{\r\n",
+          "\u2026..",
+          "\u219b",
+          "\u7b2b",
+          "&#",
+          "&gt"
+        ]
+      }
+    },
+    {
+      "tag": "skill",
+      "layer": 35,
+      "neuron": 11333,
+      "rel_shift": 0.00414,
+      "z_sec": 54.041,
+      "z_col": 34.504,
+      "poles": {
+        "up": [
+          "\uac00",
+          "ure",
+          "name",
+          "\u660e\u660e",
+          "></",
+          "\">\n",
+          "less",
+          "\ufffd"
+        ],
+        "down": [
+          "(KP",
+          "(Initialized",
+          "actionDate",
+          "(iOS",
+          " Pa\u0144stwo",
+          "SCII",
+          "_Parms",
+          ".Butter"
+        ]
+      }
+    },
+    {
+      "tag": "skill",
+      "layer": 0,
+      "neuron": 3393,
+      "rel_shift": 0.00115,
+      "z_sec": 33.4,
+      "z_col": -0.472,
+      "poles": {
+        "up": [
+          "/fixtures",
+          "eba",
+          "\u8173",
+          "\u71a8",
+          " //=",
+          "\u7bf1",
+          "rogram",
+          "sist"
+        ],
+        "down": [
+          " Luck",
+          " Indo",
+          "\u6c2a",
+          " clin",
+          "XML",
+          " Dub",
+          "\u560c",
+          "ARN"
+        ]
+      }
+    },
+    {
+      "tag": "skill",
+      "layer": 35,
+      "neuron": 2455,
+      "rel_shift": 0.00328,
+      "z_sec": 29.918,
+      "z_col": -0.366,
+      "poles": {
+        "up": [
+          "\">'\n",
+          " ...\n\n\n\n",
+          "\u0203",
+          ">\"\r\n",
+          "']))\r\n",
+          "\ufe40",
+          ",\n\n\n",
+          ".\")\r\n"
+        ],
+        "down": [
+          "\n",
+          "\r",
+          "\u06d3",
+          "\r\n",
+          "\ud872\udcf3",
+          "-------------</",
+          ".Companion",
+          "\r\r\r\n"
+        ]
+      }
+    },
+    {
+      "tag": "skill",
+      "layer": 34,
+      "neuron": 4389,
+      "rel_shift": 0.00184,
+      "z_sec": 50.195,
+      "z_col": 40.435,
+      "poles": {
+        "up": [
+          ",\u2026\n\n",
+          ",...\n\n",
+          "\uff09\r\n",
+          "...\");\r\n",
+          " ...\"\n\n",
+          " \u201d\n\n",
+          " \u2014\n\n",
+          " \",\r\n"
+        ],
+        "down": [
+          " ",
+          "1",
+          "\n",
+          ",",
+          "2",
+          " (",
+          ".",
+          "0"
+        ]
+      }
+    },
+    {
+      "tag": "skill",
+      "layer": 24,
+      "neuron": 10291,
+      "rel_shift": 0.00172,
+      "z_sec": 30.25,
+      "z_col": 0.609,
+      "poles": {
+        "up": [
+          "\u6258",
+          " \u00ad",
+          "eg",
+          " Parsons",
+          "[].",
+          " \u200b\u200b",
+          "\u605a",
+          "\u9cde"
+        ],
+        "down": [
+          " tslint",
+          "odore",
+          "anine",
+          "\u00e7\u00e3o",
+          "jmp",
+          "\u4e00\u9875",
+          "\u624d\u5e72",
+          "atre"
+        ]
+      }
+    },
+    {
+      "tag": "skill",
+      "layer": 34,
+      "neuron": 9577,
+      "rel_shift": 0.00157,
+      "z_sec": 30.615,
+      "z_col": 1.893,
+      "poles": {
+        "up": [
+          "ein",
+          "spe",
+          "\u88ab\u8ba4\u4e3a\u662f",
+          "\r\r\n",
+          "\u4ec6",
+          " \"<<",
+          "aire",
+          " dispenser"
+        ],
+        "down": [
+          " PARTICULAR",
+          "\ufffd\u5efa",
+          "\ufffd",
+          "\u0e27\u0e22",
+          "andom",
+          "\ufffd",
+          "\ufffd\u6027",
+          "\ufffd"
+        ]
+      }
+    },
+    {
+      "tag": "skill",
+      "layer": 0,
+      "neuron": 1464,
+      "rel_shift": 0.0009,
+      "z_sec": 29.056,
+      "z_col": -0.815,
+      "poles": {
+        "up": [
+          "composite",
+          "iec",
+          "letter",
+          "Composite",
+          "cpp",
+          "antd",
+          "ethylene",
+          "urator"
+        ],
+        "down": [
+          " Serialize",
+          " $__",
+          "\\Queue",
+          "\u533b\u9662",
+          "\u9610\u660e",
+          " hospital",
+          " ki\u00ean",
+          " caramel"
+        ]
+      }
+    },
+    {
+      "tag": "skill",
+      "layer": 35,
+      "neuron": 1359,
+      "rel_shift": 0.00298,
+      "z_sec": 29.091,
+      "z_col": -0.607,
+      "poles": {
+        "up": [
+          " ``",
+          "``",
+          " ```\n",
+          " ```",
+          "```",
+          " ``(",
+          "``,",
+          "``\n"
+        ],
+        "down": [
+          "......",
+          " ......",
+          " .....",
+          " ....",
+          " ........",
+          " ................",
+          " ..........",
+          "......\n\n"
+        ]
+      }
+    },
+    {
+      "tag": "skill",
+      "layer": 10,
+      "neuron": 3104,
+      "rel_shift": 0.00137,
+      "z_sec": 28.564,
+      "z_col": 0.608,
+      "poles": {
+        "up": [
+          "\u5206\u5316",
+          " quant",
+          "rouch",
+          "uplic",
+          "\u9576",
+          " cob",
+          "\u6495",
+          "cob"
+        ],
+        "down": [
+          " Advice",
+          "-condition",
+          "\u63a8\u8350",
+          "owing",
+          " Holiday",
+          "Catalog",
+          " advises",
+          " Practices"
+        ]
+      }
+    },
+    {
+      "tag": "skill",
+      "layer": 8,
+      "neuron": 992,
+      "rel_shift": 0.00099,
+      "z_sec": 25.683,
+      "z_col": 0.166,
+      "poles": {
+        "up": [
+          "\u6817",
+          "ize",
+          "arias",
+          "usi",
+          "\u4f73",
+          ".shuffle",
+          "\u8fbe\u5c14",
+          "uby"
+        ],
+        "down": [
+          "abl",
+          " untrue",
+          " columnIndex",
+          "\u5c0f\u9f99",
+          " Alone",
+          "moth",
+          "catch",
+          " puta"
+        ]
+      }
+    },
+    {
+      "tag": "skill",
+      "layer": 5,
+      "neuron": 7572,
+      "rel_shift": 0.00365,
+      "z_sec": 47.48,
+      "z_col": 44.293,
+      "poles": {
+        "up": [
+          " n\u00e9t",
+          "\u503c",
+          "\u80fd\u505a\u5230",
+          "\u51ed\u8bc1",
+          " constitu",
+          "linger",
+          "\u672c\u8eab\u7684",
+          "\u81ea\u8eab"
+        ],
+        "down": [
+          "(series",
+          "(encoded",
+          "series",
+          "-spot",
+          "\u7396",
+          "\u79e3",
+          "\u4e5d\u5927",
+          "\u71d4"
+        ]
+      }
+    },
+    {
+      "tag": "skill",
+      "layer": 19,
+      "neuron": 10664,
+      "rel_shift": 0.00186,
+      "z_sec": 29.182,
+      "z_col": 8.692,
+      "poles": {
+        "up": [
+          "\ufffd",
+          " vi",
+          " specimens",
+          " franc",
+          "tol",
+          "\u4fe6",
+          "\u4e00\u5b9a\u7684",
+          "\u560c"
+        ],
+        "down": [
+          " Charg",
+          "#line",
+          "usat",
+          "ewise",
+          "\u4e00\u7ebf\u57ce\u5e02",
+          "ENTS",
+          "lias",
+          " Clarkson"
+        ]
+      }
+    },
+    {
+      "tag": "skill",
+      "layer": 6,
+      "neuron": 422,
+      "rel_shift": 0.00487,
+      "z_sec": 41.125,
+      "z_col": 33.272,
+      "poles": {
+        "up": [
+          "\u0645\u0635\u0627\u0644\u062d",
+          "\u0645\u0635\u0644\u062d\u0629",
+          "\u0623\u0648\u0636\u0627\u0639",
+          "\u0645\u0635\u0644",
+          "\uac54",
+          "\uad76",
+          "\uc7a6",
+          "\u0645\u0641\u0627\u0648\u0636\u0627\u062a"
+        ],
+        "down": [
+          "\ufeff",
+          "\tTokenName",
+          "scri\u00e7\u00e3o",
+          "\ufeff\n",
+          "EndInit",
+          "BeginInit",
+          "\ufeff\n\n",
+          "DMETHOD"
+        ]
+      }
+    },
+    {
+      "tag": "skill",
+      "layer": 15,
+      "neuron": 5390,
+      "rel_shift": 0.00235,
+      "z_sec": 33.538,
+      "z_col": 18.579,
+      "poles": {
+        "up": [
+          "ing",
+          "e",
+          "/dis",
+          "Sdk",
+          " dire",
+          "ed",
+          " util",
+          "s"
+        ],
+        "down": [
+          "\u2022\n\n",
+          "\u0171",
+          "ippers",
+          "\u6e9f",
+          "\u8fd0\u8d39",
+          "|\n\n",
+          "_TEXTURE",
+          "\u25af"
+        ]
+      }
+    },
+    {
+      "tag": "skill",
+      "layer": 3,
+      "neuron": 7078,
+      "rel_shift": 0.00209,
+      "z_sec": 24.353,
+      "z_col": 1.488,
+      "poles": {
+        "up": [
+          " V",
+          " XX",
+          " Ch",
+          " \u200b\u200b",
+          " \u00a0",
+          " J",
+          " B",
+          "\u0438\u043d\u0434\u0438\u0432\u0438\u0434"
+        ],
+        "down": [
+          "Depth",
+          "\u7387\u8fbe\u5230",
+          "Prior",
+          "Scar",
+          "Starting",
+          "\u8d28\u91cf\u548c",
+          "Thousands",
+          "\"This"
+        ]
+      }
+    },
+    {
+      "tag": "skill",
+      "layer": 34,
+      "neuron": 8089,
+      "rel_shift": 0.00123,
+      "z_sec": 23.514,
+      "z_col": 0.117,
+      "poles": {
+        "up": [
+          ":\");\r\n",
+          ":\";\r\n",
+          "\ufe40",
+          ".*;\r\n",
+          ">\"\r\n",
+          ".\",\r\n",
+          "\"};\r\n",
+          " /*<<<"
+        ],
+        "down": [
+          "\n",
+          "\r",
+          "\r\n",
+          "\u06d3",
+          "\n   \n",
+          "\ud872\udcf3",
+          "\n     \n",
+          "\n\n\n"
+        ]
+      }
+    },
+    {
+      "tag": "skill",
+      "layer": 3,
+      "neuron": 11278,
+      "rel_shift": 0.00146,
+      "z_sec": 23.11,
+      "z_col": 0.02,
+      "poles": {
+        "up": [
+          "\ufffd\ufffd",
+          "###",
+          "\u6f37",
+          "\u628a\u81ea\u5df1\u7684",
+          "\u7f51\u53cb\u8bc4\u8bba",
+          "\u8a00\u884c",
+          " trolls",
+          "\u4e0d\u8d77"
+        ],
+        "down": [
+          " about",
+          "vie",
+          " realized",
+          " _\n\n",
+          " deck",
+          "_\n\n",
+          " driven",
+          " ca"
+        ]
+      }
+    },
+    {
+      "tag": "skill",
+      "layer": 12,
+      "neuron": 11821,
+      "rel_shift": 0.00112,
+      "z_sec": 24.486,
+      "z_col": 3.509,
+      "poles": {
+        "up": [
+          "\u7c97",
+          "\u6a44\u6984",
+          "\u6989",
+          "tent",
+          "ekt",
+          "\u6a44",
+          "mia",
+          " tent"
+        ],
+        "down": [
+          "chen",
+          "\u53d7\u5bb3",
+          "\u9a85",
+          "\u741b",
+          " ctr",
+          " *(*",
+          "_srv",
+          "\u745a"
+        ]
+      }
+    },
+    {
+      "tag": "skill",
+      "layer": 35,
+      "neuron": 10388,
+      "rel_shift": 0.00248,
+      "z_sec": 21.821,
+      "z_col": -0.621,
+      "poles": {
+        "up": [
+          "\u56db\u65b9",
+          "\u96c6\u56e2\u80a1\u4efd",
+          "\u579a",
+          "yna",
+          "\u305e",
+          "\u6085",
+          "owitz",
+          "\u989d\u5934"
+        ],
+        "down": [
+          "\u51fd\u6570",
+          " functions",
+          " function",
+          " Functions",
+          " Function",
+          "Function",
+          "functions",
+          "function"
+        ]
+      }
+    },
+    {
+      "tag": "skill",
+      "layer": 23,
+      "neuron": 4745,
+      "rel_shift": 0.00156,
+      "z_sec": 22.406,
+      "z_col": 0.929,
+      "poles": {
+        "up": [
+          "Assistant",
+          "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+          "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+          "###",
+          "##",
+          "\u8d5e\u8d4f",
+          "---\n\n",
+          "\n\n\n\n\n\n\n\n\n\n"
+        ],
+        "down": [
+          " ...\n",
+          " jud",
+          "nqu",
+          " .\n",
+          "newline",
+          "\n \n",
+          " !\n",
+          "ockey"
+        ]
+      }
+    },
+    {
+      "tag": "skill",
+      "layer": 6,
+      "neuron": 8518,
+      "rel_shift": 0.00498,
+      "z_sec": 35.625,
+      "z_col": 27.878,
+      "poles": {
+        "up": [
+          "ll",
+          "ii",
+          "II",
+          "HH",
+          "ww",
+          "zz",
+          "\u98a1",
+          "dd"
+        ],
+        "down": [
+          "Cumhurba\u015fkan",
+          "\u0623\u0648\u0636\u0627\u0639",
+          "\u0645\u0635\u0644\u062d\u0629",
+          "\u5c0f\u5fc3\u7ffc",
+          "\u0e42\u0e1b\u0e23\u0e41",
+          "\u0645\u0641\u0627\u0648\u0636\u0627\u062a",
+          "\u6f0b",
+          "\u0625\u062f\u0627\u0631"
+        ]
+      }
+    }
+  ],
+  "top_collateral_neurons": [
+    {
+      "tag": "collateral",
+      "layer": 34,
+      "neuron": 1452,
+      "rel_shift": 0.0037,
+      "z_sec": 165.955,
+      "z_col": 141.137,
+      "poles": {
+        "up": [
+          "(opcode",
+          "InThe",
+          "neas",
+          "([('",
+          "DRAM",
+          "\ufffd\ufffd",
+          "neighbors",
+          "mdir"
+        ],
+        "down": [
+          "1",
+          " ",
+          "2",
+          " (",
+          "3",
+          "5",
+          "0",
+          "4"
+        ]
+      }
+    },
+    {
+      "tag": "collateral",
+      "layer": 35,
+      "neuron": 5929,
+      "rel_shift": 0.00347,
+      "z_sec": -0.699,
+      "z_col": 54.066,
+      "poles": {
+        "up": [
+          " (...)",
+          "Southern",
+          " *.",
+          "']\",",
+          "\u9057\u61be",
+          "\u8c3f",
+          "shield",
+          "\"+\""
+        ],
+        "down": [
+          " ,",
+          " \u060c",
+          " ,\n",
+          " \uff0c",
+          " ,\r\n",
+          " ,\n\n",
+          " ,(",
+          " ,\""
+        ]
+      }
+    },
+    {
+      "tag": "collateral",
+      "layer": 31,
+      "neuron": 5473,
+      "rel_shift": 0.00296,
+      "z_sec": 90.725,
+      "z_col": 98.833,
+      "poles": {
+        "up": [
+          " \u2013",
+          " to",
+          " in",
+          " as",
+          " at",
+          " of",
+          ",",
+          "1"
+        ],
+        "down": [
+          " Swinger",
+          "apolis",
+          " Belgi",
+          " Sesso",
+          "\u0625\u0635",
+          "i\u00e9ndo",
+          "\u0645\u0635\u0627\u0644\u062d",
+          "swire"
+        ]
+      }
+    },
+    {
+      "tag": "collateral",
+      "layer": 35,
+      "neuron": 9510,
+      "rel_shift": 0.01842,
+      "z_sec": 38.813,
+      "z_col": 71.067,
+      "poles": {
+        "up": [
+          "\u0629",
+          "\u4eec",
+          "ation",
+          "\u3066\u3044\u308b",
+          "\u307e\u3059",
+          "\u6027",
+          "name",
+          "\u4ee5\u6765"
+        ],
+        "down": [
+          "mPid",
+          "\u96fb\u8a71\u53ca",
+          "\u4fdd\u8b77\u653f\u7b56",
+          "\u304a\u4e92",
+          "\u30bf\u30a4\u30df",
+          "\u30d1\u30d1\u6d3b",
+          "\u6e38\u620f\u526f\u672c",
+          "\u661f\u5df4"
+        ]
+      }
+    },
+    {
+      "tag": "collateral",
+      "layer": 33,
+      "neuron": 10933,
+      "rel_shift": 0.0032,
+      "z_sec": 126.039,
+      "z_col": 111.436,
+      "poles": {
+        "up": [
+          " ...\"\n\n",
+          "apolis",
+          "\",\"+",
+          " \"\\\"\"",
+          "\",\"\");\n",
+          "\u8001\u4eba\u5bb6",
+          " Erotic",
+          "istani"
+        ],
+        "down": [
+          " ",
+          "1",
+          "2",
+          ",",
+          "3",
+          "\n",
+          ".",
+          "0"
+        ]
+      }
+    },
+    {
+      "tag": "collateral",
+      "layer": 9,
+      "neuron": 8759,
+      "rel_shift": 0.00132,
+      "z_sec": 0.65,
+      "z_col": 47.979,
+      "poles": {
+        "up": [
+          " stocking",
+          "\u8723",
+          " stressing",
+          " snapping",
+          " Shel",
+          "DataContext",
+          "\u868c",
+          "\u0e16"
+        ],
+        "down": [
+          "ument",
+          " r\u1eddi",
+          "allback",
+          "\u73de",
+          "\u8d85\u9ad8",
+          "\u60ac",
+          "\u6700\u9ad8\u7684",
+          "irror"
+        ]
+      }
+    },
+    {
+      "tag": "collateral",
+      "layer": 1,
+      "neuron": 11629,
+      "rel_shift": 0.00471,
+      "z_sec": 58.486,
+      "z_col": 75.534,
+      "poles": {
+        "up": [
+          "\u540d\u724c",
+          "\u00e4ng",
+          " Blackhawks",
+          " thereby",
+          " Kear",
+          " dign",
+          " markings",
+          "\u4fdd\u9a7e\u62a4"
+        ],
+        "down": [
+          "\u4e1a",
+          "oli",
+          "iani",
+          "slides",
+          " Unified",
+          "htable",
+          "\u5944",
+          " Construct"
+        ]
+      }
+    },
+    {
+      "tag": "collateral",
+      "layer": 11,
+      "neuron": 2163,
+      "rel_shift": 0.00117,
+      "z_sec": 0.634,
+      "z_col": 43.214,
+      "poles": {
+        "up": [
+          "\u885d",
+          "\u87f9",
+          "\u867e",
+          " Advance",
+          "\u66f4\u6df1",
+          "\u544a\u8bc9\u5927\u5bb6",
+          "\u5de6\u624b",
+          "\u53c9"
+        ],
+        "down": [
+          "\u5e61",
+          ".bundle",
+          " Grid",
+          " grid",
+          "\u7ec4\u7ec7",
+          "_BLE",
+          ".Redis",
+          "\u4e30\u6ee1"
+        ]
+      }
+    },
+    {
+      "tag": "collateral",
+      "layer": 8,
+      "neuron": 11085,
+      "rel_shift": 0.00121,
+      "z_sec": -0.108,
+      "z_col": 41.541,
+      "poles": {
+        "up": [
+          " shrimp",
+          "\u6d6a",
+          "\u552e\u540e\u670d\u52a1",
+          "ritos",
+          " taco",
+          "\u8783\u87f9",
+          ".packet",
+          "\u4f58"
+        ],
+        "down": [
+          "paced",
+          "\u5b9a\u4e86",
+          "/browse",
+          " licensors",
+          "Wonder",
+          "\u30ca\u30a4",
+          "\u042e",
+          "away"
+        ]
+      }
+    },
+    {
+      "tag": "collateral",
+      "layer": 1,
+      "neuron": 11723,
+      "rel_shift": 0.46478,
+      "z_sec": -1.152,
+      "z_col": -1.331,
+      "poles": {
+        "up": [
+          " divis",
+          " Legends",
+          "\u5357\u5317",
+          "\u8202",
+          "\u516c\u7136",
+          " src",
+          "\u0e15\u0e33",
+          "\u0440\u043e\u0448"
+        ],
+        "down": [
+          "secs",
+          " deleg",
+          "\u4e00\u4fa7",
+          " delegates",
+          " delegate",
+          "infos",
+          "arks",
+          "IEL"
+        ]
+      }
+    },
+    {
+      "tag": "collateral",
+      "layer": 8,
+      "neuron": 6139,
+      "rel_shift": 0.00115,
+      "z_sec": 0.682,
+      "z_col": 36.18,
+      "poles": {
+        "up": [
+          "\u5708",
+          "\u7f54",
+          " desc",
+          "Dem",
+          "agnet",
+          "aille",
+          " autoload",
+          "{}]"
+        ],
+        "down": [
+          " Reporter",
+          " TAM",
+          "utions",
+          "_SYSTEM",
+          " Apprent",
+          "\u95ee\u8be2",
+          ".Resume",
+          "hani"
+        ]
+      }
+    },
+    {
+      "tag": "collateral",
+      "layer": 35,
+      "neuron": 8724,
+      "rel_shift": 0.00991,
+      "z_sec": 17.794,
+      "z_col": 43.675,
+      "poles": {
+        "up": [
+          "\u6dc7",
+          " Byrne",
+          "\u67ff",
+          " OnePlus",
+          " Swinger",
+          " mlx",
+          "\u5355\u804c\u4e1a",
+          "\u6ee8\u5dde"
+        ],
+        "down": [
+          "\u8bf4\u5230\u8fd9\u91cc",
+          " saddened",
+          "<|endoftext|>",
+          "\u6700\u7231",
+          " rumours",
+          " screwed",
+          "/themes",
+          "\u6b9a"
+        ]
+      }
+    },
+    {
+      "tag": "collateral",
+      "layer": 35,
+      "neuron": 2878,
+      "rel_shift": 0.00298,
+      "z_sec": -0.325,
+      "z_col": 33.275,
+      "poles": {
+        "up": [
+          "\",\"+",
+          "\u0965",
+          "?,?,",
+          "-,",
+          "={},",
+          "\u5e54",
+          " ($)",
+          "\u4ea1"
+        ],
+        "down": [
+          " .",
+          " .\n",
+          " .\n\n",
+          " .\r\n",
+          " ._",
+          " .$",
+          " .\"",
+          " .'"
+        ]
+      }
+    },
+    {
+      "tag": "collateral",
+      "layer": 35,
+      "neuron": 11693,
+      "rel_shift": 0.00394,
+      "z_sec": 31.946,
+      "z_col": 48.25,
+      "poles": {
+        "up": [
+          "CALLTYPE",
+          "_Statics",
+          "<LM",
+          "TEGER",
+          ".Xr",
+          ".Guna",
+          "|RF",
+          ".GetOrdinal"
+        ],
+        "down": [
+          "<|endoftext|>",
+          "\u54c8\u54c8",
+          "\ufffd",
+          "ll",
+          "\u8c0b\u5212",
+          "\u7238\u7238",
+          "\u8bb0\u8f7d",
+          " mai"
+        ]
+      }
+    },
+    {
+      "tag": "collateral",
+      "layer": 6,
+      "neuron": 5723,
+      "rel_shift": 0.00549,
+      "z_sec": 18.69,
+      "z_col": 41.115,
+      "poles": {
+        "up": [
+          "\u0623\u0648\u0636\u0627\u0639",
+          "\u0645\u0641\u0627\u0648\u0636\u0627\u062a",
+          "\u0645\u0635\u0644\u062d\u0629",
+          "\u0645\u0635\u0627\u0644\u062d",
+          "\u0645\u0646\u0627\u0637",
+          "\u0645\u0635\u0644",
+          "\u5647",
+          "\u0625\u0635"
+        ],
+        "down": [
+          "\ufeff",
+          "\u043d\u0434\u0435\u043a\u0441",
+          " addCriterion",
+          "\u044f",
+          "\u043f\u0443\u0431",
+          " \u0644\u0645\u0627\u0630\u0627",
+          "DMETHOD",
+          "\u98a1"
+        ]
+      }
+    },
+    {
+      "tag": "collateral",
+      "layer": 7,
+      "neuron": 2214,
+      "rel_shift": 0.00113,
+      "z_sec": -0.017,
+      "z_col": 30.88,
+      "poles": {
+        "up": [
+          "fit",
+          "pen",
+          "\u7c74",
+          " cereal",
+          " clashes",
+          "\ufffd\ufffd",
+          ".nd",
+          " trial"
+        ],
+        "down": [
+          "\u690d",
+          " palms",
+          "Logs",
+          "pecies",
+          "GW",
+          "\u770b\u4e0d\u61c2",
+          "\u7efc\u5408\u6027",
+          "\u690d\u7269"
+        ]
+      }
+    },
+    {
+      "tag": "collateral",
+      "layer": 35,
+      "neuron": 10037,
+      "rel_shift": 0.00751,
+      "z_sec": 40.563,
+      "z_col": 49.561,
+      "poles": {
+        "up": [
+          " ,\r\n",
+          "\u4e0d\u514b\u4e0d\u53ca",
+          "\u754c\u7b2c\u4e00",
+          "\u662f\u97e9\u56fd",
+          ".',\r\n",
+          " \",\r\n",
+          ".':",
+          ",.\n\n"
+        ],
+        "down": [
+          "<|endoftext|>",
+          " ",
+          "\n",
+          " (",
+          "1",
+          "2",
+          "\n\n",
+          "\u00a0"
+        ]
+      }
+    },
+    {
+      "tag": "collateral",
+      "layer": 1,
+      "neuron": 11765,
+      "rel_shift": 0.37743,
+      "z_sec": -1.152,
+      "z_col": -1.331,
+      "poles": {
+        "up": [
+          "\u4e00\u4fa7",
+          "secs",
+          " delegates",
+          "\ufffd",
+          "infos",
+          "icap",
+          "langs",
+          "\u0441\u043a\u0430"
+        ],
+        "down": [
+          "\u02c7",
+          " divis",
+          "\u758f",
+          " Osman",
+          "enuity",
+          ".neo",
+          " Legends",
+          " ValidationResult"
+        ]
+      }
+    },
+    {
+      "tag": "collateral",
+      "layer": 1,
+      "neuron": 11556,
+      "rel_shift": 0.363,
+      "z_sec": -1.152,
+      "z_col": -1.331,
+      "poles": {
+        "up": [
+          "\u4e45",
+          "\u4e92\u8054\u4e92\u901a",
+          "\u7687\u540e",
+          " '{}'",
+          "Mr",
+          "\u539f\u6807\u9898",
+          "Raster",
+          "\u521d\u7ea7"
+        ],
+        "down": [
+          " Lana",
+          "\u5728\u751f\u6d3b\u4e2d",
+          "stones",
+          "\u751f\u4ea7\u7684",
+          "Scar",
+          "getField",
+          "\u597d\u5417",
+          "\u4e0a\u95e8"
+        ]
+      }
+    },
+    {
+      "tag": "collateral",
+      "layer": 1,
+      "neuron": 11728,
+      "rel_shift": 0.36011,
+      "z_sec": -1.152,
+      "z_col": -1.331,
+      "poles": {
+        "up": [
+          "\u5965\u5730",
+          "\u9157",
+          "aken",
+          "brook",
+          "Rpc",
+          "aise",
+          "\u4e3b\u8425",
+          "\u88ab\u6dd8\u6c70"
+        ],
+        "down": [
+          "\u02c7",
+          "/validation",
+          " brand",
+          "SRC",
+          "fern",
+          " contents",
+          "\u4e0d\u5b58\u5728",
+          "\u02d9"
+        ]
+      }
+    },
+    {
+      "tag": "collateral",
+      "layer": 1,
+      "neuron": 11532,
+      "rel_shift": 0.356,
+      "z_sec": -1.152,
+      "z_col": -1.331,
+      "poles": {
+        "up": [
+          " alignment",
+          " Alignment",
+          "Configurer",
+          "onso",
+          " Installer",
+          " heav",
+          " Fond",
+          " dedication"
+        ],
+        "down": [
+          "ndx",
+          "-fields",
+          "\u6cd5",
+          " ile",
+          "\u6253\u5361",
+          "secs",
+          "\u745a",
+          "aad"
+        ]
+      }
+    },
+    {
+      "tag": "collateral",
+      "layer": 8,
+      "neuron": 1689,
+      "rel_shift": 0.00134,
+      "z_sec": -0.133,
+      "z_col": 27.582,
+      "poles": {
+        "up": [
+          " airs",
+          "\u6845",
+          " corres",
+          "itude",
+          ".air",
+          " demos",
+          " cancelled",
+          ".pref"
+        ],
+        "down": [
+          " lap",
+          " ac",
+          "\u70eb",
+          "MR",
+          "priv",
+          "_EXPECT",
+          "\u30ab\u30e1",
+          "\u86ed"
+        ]
+      }
+    },
+    {
+      "tag": "collateral",
+      "layer": 1,
+      "neuron": 11560,
+      "rel_shift": 0.35015,
+      "z_sec": -1.152,
+      "z_col": -1.331,
+      "poles": {
+        "up": [
+          ".shtml",
+          ".neo",
+          " Uploaded",
+          " dedication",
+          " divis",
+          " alignment",
+          " Casinos",
+          "ollision"
+        ],
+        "down": [
+          "secs",
+          "aad",
+          "\u5429",
+          "\u89c7",
+          "\u00fa",
+          "\u5e02\u573a\u8425\u9500",
+          "langs",
+          " embarrassment"
+        ]
+      }
+    },
+    {
+      "tag": "collateral",
+      "layer": 1,
+      "neuron": 11719,
+      "rel_shift": 0.34848,
+      "z_sec": -1.152,
+      "z_col": -1.331,
+      "poles": {
+        "up": [
+          "\u5965\u5730",
+          "istrator",
+          "atron",
+          "ulen",
+          "ienia",
+          ".reporting",
+          "\u770b\u597d",
+          "NESS"
+        ],
+        "down": [
+          "\u02c7",
+          "\u716e",
+          "\u5a31",
+          " Legends",
+          "blo",
+          "fern",
+          "\u7edf",
+          "/sm"
+        ]
+      }
+    },
+    {
+      "tag": "collateral",
+      "layer": 1,
+      "neuron": 11521,
+      "rel_shift": 0.34358,
+      "z_sec": -1.152,
+      "z_col": -1.331,
+      "poles": {
+        "up": [
+          "Configurer",
+          ".shtml",
+          "EFR",
+          "\u591c",
+          ".neo",
+          "crawl",
+          "\u8d64",
+          "\u0440\u043e\u0448"
+        ],
+        "down": [
+          "secs",
+          "icha",
+          "langs",
+          "\u8d4e",
+          "\u5429",
+          "-fields",
+          " pleasure",
+          "\u4e50\u610f"
+        ]
+      }
+    },
+    {
+      "tag": "collateral",
+      "layer": 34,
+      "neuron": 8928,
+      "rel_shift": 0.0022,
+      "z_sec": -0.129,
+      "z_col": 26.438,
+      "poles": {
+        "up": [
+          " ,",
+          " ,'",
+          " \u060c",
+          " ,\r\n",
+          " ,\n",
+          " \uff0c",
+          " ,-",
+          "athi"
+        ],
+        "down": [
+          " .",
+          " .\n",
+          " .\n\n",
+          " .\r\n",
+          " .$",
+          " ._",
+          " .\"",
+          " .'"
+        ]
+      }
+    },
+    {
+      "tag": "collateral",
+      "layer": 1,
+      "neuron": 11592,
+      "rel_shift": 0.3332,
+      "z_sec": -1.152,
+      "z_col": -1.331,
+      "poles": {
+        "up": [
+          "\u4f0f",
+          "\u5730\u9053",
+          "iddy",
+          ".width",
+          "wig",
+          "fern",
+          "\u8e0f",
+          "\u4efb"
+        ],
+        "down": [
+          "istrator",
+          "aken",
+          "\u6a44",
+          "alta",
+          "aaaaaaaa",
+          " deleg",
+          " mutable",
+          "\u770b\u597d"
+        ]
+      }
+    },
+    {
+      "tag": "collateral",
+      "layer": 1,
+      "neuron": 11757,
+      "rel_shift": 0.33279,
+      "z_sec": -1.152,
+      "z_col": -1.331,
+      "poles": {
+        "up": [
+          "\u5728\u751f\u6d3b\u4e2d",
+          "aken",
+          "\u8bf0",
+          "kah",
+          "EST",
+          "ian",
+          "istrator",
+          "_MUX"
+        ],
+        "down": [
+          "\u529d",
+          "ued",
+          " flush",
+          "\u539f\u6765\u662f",
+          "berg",
+          " vet",
+          "Vu",
+          " scratch"
+        ]
+      }
+    },
+    {
+      "tag": "collateral",
+      "layer": 10,
+      "neuron": 3254,
+      "rel_shift": 0.00107,
+      "z_sec": 0.623,
+      "z_col": 26.325,
+      "poles": {
+        "up": [
+          "sembling",
+          "\u4e16\u754c\u7ecf\u6d4e",
+          "APH",
+          "(optional",
+          "orre",
+          "\ufffd",
+          "\u4f60\u5728",
+          "tribute"
+        ],
+        "down": [
+          " Wik",
+          " wiki",
+          " wik",
+          "Wiki",
+          " Wikipedia",
+          " Wiki",
+          "utex",
+          "Wik"
+        ]
+      }
+    },
+    {
+      "tag": "collateral",
+      "layer": 9,
+      "neuron": 7249,
+      "rel_shift": 0.00139,
+      "z_sec": 0.32,
+      "z_col": 25.725,
+      "poles": {
+        "up": [
+          " Jerusalem",
+          "acon",
+          "MeasureSpec",
+          "rum",
+          " mus",
+          "\u7941",
+          "atra",
+          "ISON"
+        ],
+        "down": [
+          "\u5931\u6548",
+          " Naruto",
+          ">_",
+          "\u547d\u540d\u4e3a",
+          "\u6a31",
+          " Named",
+          "\u66b4",
+          "\u8f70\u70b8"
+        ]
+      }
+    }
+  ]
+}

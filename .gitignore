@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Generated experiment checkpoints & run outputs (published summary JSONs live in results/)
+out/
+checkpoints/
+*.pt
+*.safetensors
+*.jsonl
+*.log
+
+# OS
+.DS_Store
